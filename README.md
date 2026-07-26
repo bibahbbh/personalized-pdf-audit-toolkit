@@ -1,9 +1,9 @@
 # PDF Document Automation Toolkit
 
 Three small Python CLI tools built to clean up and audit a large folder of
-scanned PDF documents during a records-management / document-liquidation
-project. Originally built with AI assistance, then reviewed, tested, and
-modified by hand before use against real data.
+scanned PDF documents during a records-management project. Originally built 
+with AI assistance, then reviewed, tested, and modified by hand before 
+use against real data.
 
 All three are safe by default: each supports a dry-run / report-only mode
 so nothing is changed on disk until you explicitly confirm.
